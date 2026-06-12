@@ -10,6 +10,9 @@ const students =
         hobbies: ["Reading", "Traveling", "Cooking"],
     },
     {
+
+
+        
         name: "Mradul",
         age: 19,
         totalMarks: 90,
